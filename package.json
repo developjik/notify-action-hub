@@ -4,8 +4,13 @@
   "private": true,
   "description": "Collection of GitHub Actions that notify Slack/Discord/Telegram about GitHub events",
   "workspaces": [
-    "common",
-    "notify-on-*"
+    "notify-on-branch-delete",
+    "notify-on-commit-comment",
+    "notify-on-failure",
+    "notify-on-issue",
+    "notify-on-pr",
+    "notify-on-push",
+    "notify-on-release"
   ],
   "engines": {
     "node": ">=24"
