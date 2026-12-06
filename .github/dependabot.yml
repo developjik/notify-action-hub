@@ -7,36 +7,8 @@ updates:
       interval: weekly
 
   # npm 디펜던시 — 월간
-  # 루트 워크스페이스 + 7개 액션 디렉터리 (단일 루트 lock 파일 사용)
+  # 단일 루트 lock 파일을 사용하는 npm 워크스페이스이므로 루트만 감시한다.
   - package-ecosystem: npm
     directory: /
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: /notify-on-branch-delete
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: /notify-on-commit-comment
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: /notify-on-failure
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: /notify-on-issue
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: /notify-on-pr
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: /notify-on-push
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: /notify-on-release
     schedule:
       interval: monthly
